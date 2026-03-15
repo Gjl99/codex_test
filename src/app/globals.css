@@ -1,0 +1,45 @@
+:root {
+  --bg: #f3f1ea;
+  --bg-strong: #d9d1bf;
+  --panel: rgba(255, 252, 242, 0.86);
+  --panel-strong: #fff8e6;
+  --text: #1f1a11;
+  --text-soft: #5f5541;
+  --line: rgba(76, 60, 26, 0.18);
+  --brand: #c45721;
+  --brand-strong: #8f3912;
+  --ok: #1d7a4a;
+  --warn: #a76d12;
+  --error: #a1301a;
+  --shadow: 0 14px 40px rgba(80, 49, 10, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(80rem 50rem at -15% -20%, rgba(196, 87, 33, 0.22), transparent 70%),
+    radial-gradient(65rem 30rem at 110% 5%, rgba(134, 170, 118, 0.24), transparent 75%),
+    linear-gradient(165deg, #f9f7f0 0%, var(--bg) 60%, var(--bg-strong) 100%);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
